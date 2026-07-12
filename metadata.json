@@ -1,0 +1,6 @@
+{
+  "name": "SK Attendance",
+  "description": "SK Attendance is a comprehensive, offline-first mobile assistant for employee shift tracking, duty records, and financial management. Features includes shift/calendar tracking, overtime calculation, advance salary ledger, and HR synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
